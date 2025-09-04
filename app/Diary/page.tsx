@@ -220,7 +220,7 @@ const handleSubmit=async(e: React.FormEvent)=>{
                 
                 </div>
                 <div className='flex mt-4 items-center justify-center'>
-                <p className='text-center font-semibold'>Estimated calories:  {calories}  kcal</p>
+                <p className='text-center font-semibold'>Estimated calories:  {calories}  cal</p>
                 </div>
               </div>
 
