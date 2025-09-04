@@ -12,7 +12,7 @@ export default function Diary() {
   const [lastTime, setLastTime] = useState("");
   const waterGoal = 2.5;
   const [food,setFood]=useState("")
-  const [calories,setCalories]=useState("")
+  const [calories,setCalories]=useState<number|null>(null)
  
   
 
