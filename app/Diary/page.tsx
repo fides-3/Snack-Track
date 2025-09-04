@@ -187,8 +187,12 @@ const handleSubmit=async(e: React.FormEvent)=>{
               <div className='absolute top-0 right-0'>
                 <CalendarPicker/>
               </div>
-              <p className="text-sm text-center text-gray-700"><i>Click a date to view food and calories for that day. </i></p>
-                
+              <p className="text-sm text-center text-gray-700">
+                <i>Click a date to view food and calories for that day.<br></br>
+                   Refresh page after every input.
+                    </i>
+                    </p>
+              {/* <p className="text-sm text-center text-gray-700"><i>Refresh page after every input</i></p>   */}
                 {/* Header */}
                 <h2 className="text-center text-blue-500 font-medium text-xl mb-6 underline">
                   DAILY DIARY
